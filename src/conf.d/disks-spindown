@@ -1,3 +1,10 @@
+# Idle timeout in seconds before spindown (default: 1800).
 timeout=5400
+
+# How often to poll /proc/diskstats (default: 60).
 polling_interval=600
-# disks="sda sdb"
+
+# Required: space-separated disk basenames (not full paths).
+# Do not list the system/root disk — spindown can hang the machine.
+# Example: disks="sdb sdc"
+disks=""

@@ -1,5 +1,12 @@
 # Change Log
 
+## 1.2 - 2025-12-11
+- Require explicit `disks=` (no auto-discovery of all sd* devices)
+- Unify config path to `/etc/disks-spindown.conf` for script, systemd, and OpenRC
+- Harden shell: quoting, disk name validation, dependency checks, safer smartctl handling
+- Fix config `source` redirect; fix systemd Description; package OpenRC init script
+- Expand README; Makefile `clean` / `.PHONY`
+
 ## 1.1 - 2025-05-25
 - Fix logging
 

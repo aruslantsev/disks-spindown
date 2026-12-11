@@ -1,9 +1,12 @@
 [Unit]
-Description=disks-poweroff service
+Description=disks-spindown service
+After=local-fs.target
+
 [Service]
 Type=simple
 ExecStart=/usr/bin/disks-spindown /etc/disks-spindown.conf
 Restart=always
 RestartSec=10s
+
 [Install]
 WantedBy=multi-user.target

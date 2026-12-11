@@ -1,9 +1,9 @@
 #!/sbin/openrc-run
 # Copyright 2025 Andrei Ruslantsev
-# Distributed under the terms of the GNU General Public License v2
+# Distributed under the terms of the GNU General Public License v3 or later
 
 supervisor="supervise-daemon"
-command="/usr/bin/disks-spindown /etc/conf.d/disks-spindown"
+command="/usr/bin/disks-spindown /etc/disks-spindown.conf"
 
 depend() {
 	use logger

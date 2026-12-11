@@ -2,6 +2,9 @@ Package: disks-spindown
 Version: {{ VERSION }}
 Architecture: all
 Depends: hdparm, smartmontools, bash
-Maintainer: Andrei Ruslantsev <test@example.com>
-Description: Spins down inactive disks after timeout.
- Spins down inactive disks after timeout.
+Maintainer: Andrei Ruslantsev
+Section: admin
+Priority: optional
+Description: Spins down inactive disks after timeout
+ Daemon that monitors disk I/O and runs hdparm -yY after an idle timeout.
+ Configure disks= in /etc/disks-spindown.conf before enabling the service.
